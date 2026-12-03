@@ -14,9 +14,8 @@
   --ice:#e8f6ff;
   --orange:#ff8a00;
   --text:#18334f;
-  --muted:#6b8197;
 }
-* { box-sizing:border-box; }
+* {box-sizing:border-box}
 body {
   margin:0;
   font-family:Arial,sans-serif;
@@ -26,125 +25,173 @@ body {
 header {
   background:linear-gradient(120deg,#0754ad,#0b9ff0);
   color:white;
-  padding:22px 16px;
-  border-radius:0 0 22px 22px;
+  padding:20px 15px;
+  border-radius:0 0 20px 20px;
 }
-.header-row {
-  display:flex;
-  align-items:center;
-  gap:12px;
-}
+.header-row {display:flex;align-items:center;gap:12px}
 .logo {
-  width:58px;height:58px;
-  border-radius:14px;
-  background:white;
-  object-fit:contain;
-  padding:5px;
+  width:58px;height:58px;border-radius:13px;
+  background:white;object-fit:contain;padding:5px;
 }
-header h1 {font-size:20px;margin:0 0 5px;}
-header p {font-size:12px;margin:0;opacity:.9;}
-main {padding:14px;max-width:850px;margin:auto;}
+header h1 {font-size:19px;margin:0 0 5px}
+header p {font-size:12px;margin:0}
+main {padding:14px;max-width:850px;margin:auto}
 .card {
-  background:white;
-  border-radius:16px;
-  padding:16px;
-  margin-bottom:14px;
-  box-shadow:0 4px 16px #174a7010;
+  background:white;border-radius:15px;
+  padding:15px;margin-bottom:14px;
+  box-shadow:0 4px 15px #174a7010;
 }
-h2 {font-size:16px;color:var(--navy);margin:0 0 14px;}
+h2 {font-size:16px;color:var(--navy);margin:0 0 13px}
 label {
-  display:block;
-  font-size:12px;
-  font-weight:bold;
-  margin:10px 0 5px;
-  color:#49647e;
+  display:block;font-size:12px;font-weight:bold;
+  margin:10px 0 5px;color:#49647e;
 }
 input,textarea {
-  width:100%;
-  padding:11px;
-  border:1px solid #d5e5f1;
-  border-radius:9px;
-  font-size:14px;
-  background:#fbfdff;
+  width:100%;padding:11px;border:1px solid #d5e5f1;
+  border-radius:9px;font-size:14px;background:#fbfdff;
   color:var(--text);
 }
-textarea {min-height:65px;resize:vertical;}
-.two {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:10px;
-}
+textarea {min-height:65px;resize:vertical}
+.two {display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .item {
-  border:1px solid #dcebf5;
-  border-radius:12px;
-  padding:12px;
-  margin-bottom:10px;
-  background:#fbfdff;
+  border:1px solid #dcebf5;border-radius:12px;
+  padding:12px;margin-bottom:10px;background:#fbfdff;
 }
 .item-grid {
-  display:grid;
-  grid-template-columns:1fr 75px 100px;
-  gap:7px;
+  display:grid;grid-template-columns:1fr 65px 90px;gap:7px;
 }
 button {
-  border:0;
-  border-radius:10px;
-  padding:12px 14px;
-  font-size:13px;
-  font-weight:bold;
-  cursor:pointer;
+  border:0;border-radius:10px;padding:12px 14px;
+  font-size:13px;font-weight:bold;cursor:pointer;
 }
-.primary {background:var(--blue);color:white;}
-.orange {background:var(--orange);color:white;}
-.light {background:var(--ice);color:var(--navy);}
-.danger {background:#fff0ef;color:#c0392b;padding:8px 11px;}
-.actions {display:grid;grid-template-columns:1fr 1fr;gap:9px;}
-.full {width:100%;margin-top:10px;}
+.primary {background:var(--blue);color:white}
+.orange {background:var(--orange);color:white}
+.light {background:var(--ice);color:var(--navy)}
+.danger {background:#fff0ef;color:#c0392b;padding:8px 11px}
+.actions {display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.full {width:100%;margin-top:10px}
 .total-line {
   display:flex;justify-content:space-between;
-  padding:7px 0;font-size:14px;
+  padding:7px 0;font-size:13px;
 }
 .grand {
-  border-top:2px solid #cce6f8;
-  margin-top:7px;padding-top:13px;
-  font-size:19px;font-weight:bold;color:var(--navy);
+  border-top:2px solid #cce6f8;margin-top:7px;
+  padding-top:12px;font-size:18px;font-weight:bold;
+  color:var(--navy);
 }
-.small {font-size:11px;color:var(--muted);}
-#historyList button {margin:5px 4px 5px 0;}
+.small {font-size:11px;color:#6b8197}
+#historyList button {margin:5px 4px 5px 0}
+
+/* A4 QUOTATION */
 .preview {
-  border:1px solid #d6e5ef;
-  padding:18px;
-  background:white;
-  color:#20364a;
-  overflow-wrap:anywhere;
+  width:100%;min-height:270mm;background:white;
+  padding:12mm;color:#111;overflow-wrap:anywhere;
+  font-family:Arial,sans-serif;
 }
 .preview-head {
   display:flex;align-items:center;gap:12px;
-  border-bottom:3px solid #0878e8;
-  padding-bottom:12px;
+  padding-bottom:7mm;
 }
-.preview-logo {width:65px;height:65px;object-fit:contain;}
-.preview h2 {font-size:20px;margin:0;color:#073b78;}
-.preview table {width:100%;border-collapse:collapse;margin-top:15px;font-size:12px;}
-.preview th {background:#e8f6ff;color:#073b78;}
-.preview th,.preview td {padding:8px 5px;border:1px solid #dce8f0;text-align:left;}
-.preview-total {margin-left:auto;width:65%;max-width:270px;}
+.preview-logo {
+  width:36mm;height:36mm;object-fit:contain;flex:none;
+}
+.company-details {
+  font-family:Georgia,serif;font-size:12px;
+  line-height:1.4;font-weight:bold;color:#111;
+}
+.company-details h2 {
+  font-family:Georgia,serif;font-size:19px;
+  margin:0 0 4px;color:#111;
+}
+.preview-title {
+  text-align:right;font-size:27px;
+  letter-spacing:1px;color:#1684ad;
+  margin:0 0 5mm;font-weight:500;
+}
+.preview-meta {
+  width:45%;margin-left:auto;
+  border-collapse:collapse;font-size:12px;
+}
+.preview-meta td {border:1px solid #333;padding:8px}
+.customer-box {
+  width:47%;min-height:43mm;border:1.5px solid #333;
+  margin:10mm 0 7mm;font-family:Georgia,serif;
+  font-size:12px;
+}
+.box-title {
+  padding:8px 10px;border-bottom:1.5px solid #333;
+  font-weight:bold;
+}
+.box-content {
+  padding:8px 10px;line-height:1.5;
+  white-space:pre-wrap;
+}
+.preview table {
+  width:100%;border-collapse:collapse;
+  margin-top:7mm;font-size:12px;
+}
+.preview th {
+  background:#e8e8e8;color:#111;
+  text-align:center;font-weight:bold;
+}
+.preview th,.preview td {
+  padding:8px 6px;border:1.5px solid #333;
+}
+.preview td:first-child {text-align:left}
+.preview td:not(:first-child) {text-align:right}
+.amount-row td {
+  font-weight:bold;font-size:14px;padding:11px 8px;
+}
+.amount-row td:first-child {text-align:right}
+.terms-title {
+  font-family:Georgia,serif;font-size:17px;
+  font-weight:bold;text-decoration:underline;
+  margin:5mm 0 3mm;
+}
+.terms-copy {
+  font-family:Georgia,serif;font-size:12px;
+  line-height:1.5;white-space:pre-wrap;
+}
 .signatures {
-  display:grid;grid-template-columns:1fr 1fr;gap:25px;
-  margin-top:55px;font-size:11px;
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:25mm;margin-top:22mm;
+  font-family:Georgia,serif;font-size:12px;
+  text-align:center;
 }
-.signatures div {border-top:1px solid #526a80;padding-top:7px;}
-footer {text-align:center;padding:15px;color:#7890a5;font-size:11px;}
+.signature-line {
+  border-top:1px dotted #333;
+  width:70%;margin:0 auto 5px;
+}
+.thank-you {
+  text-align:center;margin-top:18mm;
+  color:#101b68;font-family:Georgia,serif;
+  font-size:17px;font-style:italic;font-weight:bold;
+}
+.hidden-totals {display:none}
+footer {
+  text-align:center;padding:15px;
+  color:#7890a5;font-size:11px;
+}
 @media(max-width:480px) {
-  .item-grid {grid-template-columns:1fr 65px 85px;}
-  .preview {padding:10px;}
+  .item-grid {grid-template-columns:1fr 60px 80px}
+  .preview {padding:6mm;min-height:0}
+  .company-details h2 {font-size:14px}
+  .company-details {font-size:10px}
+  .preview-logo {width:25mm;height:25mm}
+  .preview-title {font-size:22px}
 }
 @media print {
-  body {background:white;}
-  header, main > .card, footer, .no-print {display:none!important;}
-  main {padding:0;max-width:none;}
-  #printArea {display:block!important;border:0;padding:8mm;}
-  @page {size:A4;margin:10mm;}
+  body {background:white}
+  header,main > .card:not(#printArea),footer,.no-print {
+    display:none!important;
+  }
+  main {padding:0;max-width:none;margin:0}
+  #printArea {
+    display:block!important;border:0;padding:0;
+    margin:0;box-shadow:none;
+  }
+  .preview {border:0;padding:0;min-height:0}
+  @page {size:A4;margin:12mm}
 }
 </style>
 </head>
@@ -154,7 +201,7 @@ footer {text-align:center;padding:15px;color:#7890a5;font-size:11px;}
 <header>
   <div class="header-row">
     <img id="topLogo" class="logo" alt="TechVibe Logo"
-      src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Crect width='100' height='100' rx='15' fill='%23ffffff'/%3E%3Ctext x='50' y='58' font-size='23' text-anchor='middle' fill='%230878e8' font-weight='bold'%3ETV%3C/text%3E%3C/svg%3E">
+    src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Crect width='100' height='100' rx='15' fill='%23ffffff'/%3E%3Ctext x='50' y='58' font-size='23' text-anchor='middle' fill='%230878e8' font-weight='bold'%3ETV%3C/text%3E%3C/svg%3E">
     <div>
       <h1>TECHVIBE QUOTATION MAKER</h1>
       <p>Cooling Solutions · Professional A/C Services</p>
@@ -221,7 +268,7 @@ footer {text-align:center;padding:15px;color:#7890a5;font-size:11px;}
   <div class="total-line"><span>Other Charges</span><strong id="otherView">LKR 0.00</strong></div>
   <div class="total-line grand"><span>Grand Total</span><strong id="grandTotal">LKR 0.00</strong></div>
   <label>Additional Notes / Terms</label>
-  <textarea id="notes" placeholder="Quotation terms, payment details or additional notes"></textarea>
+  <textarea id="notes" placeholder="Additional notes or payment details"></textarea>
 </section>
 
 <section class="card no-print">
@@ -240,65 +287,83 @@ footer {text-align:center;padding:15px;color:#7890a5;font-size:11px;}
   <div id="historyList" class="small">No saved quotations yet.</div>
 </section>
 
+<!-- PRINTABLE A4 QUOTATION -->
 <section class="card" id="printArea">
-  <div class="preview">
-    <div class="preview-head">
-      <img id="previewLogo" class="preview-logo" alt="Logo">
-      <div>
-        <h2>TECHVIBE COOLING SOLUTIONS</h2>
-        <div class="small">Professional Air Conditioning Services</div>
-        <div class="small">Colombo, Sri Lanka</div>
-        <div class="small">075 603 1417 | 078 770 8831</div>
-        <div class="small">Techvibecoolingsolutions@gmail.com</div>
-      </div>
+<div class="preview">
+
+  <div class="preview-head">
+    <img id="previewLogo" class="preview-logo" alt="TechVibe Logo">
+    <div class="company-details">
+      <h2>TECHVIBE COOLING SOLUTIONS</h2>
+      No.142/59, Kirimandala Mawatha,<br>
+      Narahenpita, Colombo 05.<br>
+      Email: Techvibecoolingsolutions@gmail.com<br>
+      Tel: 075 603 1417 / 078 770 8831
     </div>
-
-    <h2 style="text-align:center;margin:18px 0;">QUOTATION</h2>
-
-    <div class="two">
-      <div><b>Quotation No:</b> <span id="pNo"></span></div>
-      <div><b>Date:</b> <span id="pDate"></span></div>
-      <div><b>Valid Until:</b> <span id="pValid"></span></div>
-    </div>
-
-    <hr style="border:0;border-top:1px solid #dce8f0;margin:14px 0;">
-
-    <b>Customer Details</b>
-    <p style="font-size:12px;line-height:1.7;margin:6px 0;">
-      <b>Name:</b> <span id="pCustomer"></span><br>
-      <b>Address:</b> <span id="pAddress"></span><br>
-      <b>Phone:</b> <span id="pPhone"></span><br>
-      <b>A/C Model:</b> <span id="pModel"></span>
-    </p>
-
-    <table>
-      <thead>
-        <tr><th>#</th><th>Description</th><th>Qty</th><th>Rate</th><th>Amount</th></tr>
-      </thead>
-      <tbody id="pItems"></tbody>
-    </table>
-
-    <div class="preview-total">
-      <div class="total-line"><span>Subtotal</span><b id="pSubtotal"></b></div>
-      <div class="total-line"><span>Discount</span><b id="pDiscount"></b></div>
-      <div class="total-line"><span>Other Charges</span><b id="pOther"></b></div>
-      <div class="total-line grand"><span>Total</span><b id="pTotal"></b></div>
-    </div>
-
-    <div style="margin-top:18px;font-size:12px;">
-      <b>Additional Notes / Terms</b>
-      <p id="pNotes" style="white-space:pre-wrap;"></p>
-    </div>
-
-    <div class="signatures">
-      <div>Agil Nivedan<br><b>Founder &amp; Owner</b><br>TechVibe Cooling Solutions</div>
-      <div>Customer Acceptance / Signature</div>
-    </div>
-
-    <p style="text-align:center;font-size:11px;margin-top:35px;color:#0878e8;">
-      Thank you for choosing TechVibe Cooling Solutions!
-    </p>
   </div>
+
+  <h1 class="preview-title">QUOTATION</h1>
+
+  <table class="preview-meta">
+    <tr><td>Date</td><td id="pDate"></td></tr>
+    <tr><td>Quotation No.</td><td id="pNo"></td></tr>
+    <tr><td>Valid Until</td><td id="pValid"></td></tr>
+  </table>
+
+  <div class="customer-box">
+    <div class="box-title">Name / Address</div>
+    <div class="box-content">
+      <b id="pCustomer"></b><br>
+      <span id="pAddress"></span><br>
+      <span id="pPhone"></span><br>
+      <span id="pModel"></span>
+    </div>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width:72%">Description</th>
+        <th style="width:10%">Qty</th>
+        <th style="width:18%">Total</th>
+      </tr>
+    </thead>
+    <tbody id="pItems"></tbody>
+    <tfoot>
+      <tr class="amount-row">
+        <td colspan="2">Total Amount</td>
+        <td id="pTotal"></td>
+      </tr>
+    </tfoot>
+  </table>
+
+  <div class="hidden-totals">
+    <span id="pSubtotal"></span>
+    <span id="pDiscount"></span>
+    <span id="pOther"></span>
+  </div>
+
+  <div class="terms-title">Terms &amp; Conditions</div>
+  <div class="terms-copy">- Quotation Validity: 30 days from the quotation date.
+- Any Additional Works will be quoted separately.</div>
+  <p id="pNotes" class="terms-copy"></p>
+
+  <div class="signatures">
+    <div>
+      <div class="signature-line"></div>
+      Prepared By
+    </div>
+    <div>
+      <div class="signature-line"></div>
+      Approved By
+    </div>
+  </div>
+
+  <p class="thank-you">
+    Thank you for Choosing "TechVibe Cooling Solutions".
+  </p>
+
+</div>
 </section>
 
 </main>
@@ -307,7 +372,11 @@ footer {text-align:center;padding:15px;color:#7890a5;font-size:11px;}
 
 <script>
 const $ = id => document.getElementById(id);
-const money = n => "LKR " + Number(n || 0).toLocaleString("en-LK",{minimumFractionDigits:2,maximumFractionDigits:2});
+
+const money = n => "LKR " + Number(n || 0).toLocaleString("en-LK", {
+  minimumFractionDigits:2,
+  maximumFractionDigits:2
+});
 
 let logoData = localStorage.getItem("tv_quote_logo") || "";
 
@@ -320,27 +389,53 @@ function setNewNumber() {
   $("quoteNo").value = nextNumber();
 }
 
+function escapeHTML(value) {
+  return String(value).replace(/[&<>"']/g, c => ({
+    "&":"&amp;",
+    "<":"&lt;",
+    ">":"&gt;",
+    '"':"&quot;",
+    "'":"&#39;"
+  })[c]);
+}
+
 function addItem(description="",qty=1,rate=0) {
   const div = document.createElement("div");
   div.className = "item";
+
   div.innerHTML = `
     <div class="item-grid">
-      <div><label>Description</label><input class="desc" placeholder="A/C service or item"></div>
-      <div><label>Qty</label><input class="qty" type="number" min="0" step="any" value="1"></div>
-      <div><label>Rate (LKR)</label><input class="rate" type="number" min="0" step="any" value="0"></div>
+      <div>
+        <label>Description</label>
+        <input class="desc" placeholder="A/C service or item">
+      </div>
+      <div>
+        <label>Qty</label>
+        <input class="qty" type="number" min="0" step="any" value="1">
+      </div>
+      <div>
+        <label>Rate (LKR)</label>
+        <input class="rate" type="number" min="0" step="any" value="0">
+      </div>
     </div>
-    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px;">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px">
       <span class="small">Amount: <b class="lineAmount">LKR 0.00</b></span>
       <button class="danger removeBtn" type="button">Remove</button>
     </div>`;
+
   div.querySelector(".desc").value = description;
   div.querySelector(".qty").value = qty;
   div.querySelector(".rate").value = rate;
-  div.querySelectorAll("input").forEach(input => input.addEventListener("input",updateAll));
+
+  div.querySelectorAll("input").forEach(input => {
+    input.addEventListener("input",updateAll);
+  });
+
   div.querySelector(".removeBtn").onclick = () => {
     div.remove();
     updateAll();
   };
+
   $("items").appendChild(div);
   updateAll();
 }
@@ -356,11 +451,13 @@ function getItems() {
 function updateAll() {
   const rows = getItems();
   let subtotal = 0;
+
   rows.forEach((item,i) => {
     const amount = item.qty * item.rate;
     subtotal += amount;
     document.querySelectorAll(".lineAmount")[i].textContent = money(amount);
   });
+
   const discount = Math.max(0,Number($("discount").value)||0);
   const other = Math.max(0,Number($("other").value)||0);
   const total = Math.max(0,subtotal-discount+other);
@@ -371,8 +468,8 @@ function updateAll() {
   $("grandTotal").textContent = money(total);
 
   $("pNo").textContent = $("quoteNo").value;
-  $("pDate").textContent = $("quoteDate").value;
-  $("pValid").textContent = $("validDate").value;
+  $("pDate").textContent = formatDate($("quoteDate").value);
+  $("pValid").textContent = formatDate($("validDate").value);
   $("pCustomer").textContent = $("customer").value;
   $("pAddress").textContent = $("address").value;
   $("pPhone").textContent = $("phone").value;
@@ -383,24 +480,24 @@ function updateAll() {
   $("pTotal").textContent = money(total);
   $("pNotes").textContent = $("notes").value;
 
-  $("pItems").innerHTML = rows.map((item,i)=>`
+  $("pItems").innerHTML = rows.map((item,i) => `
     <tr>
-      <td>${i+1}</td>
       <td>${escapeHTML(item.description)}</td>
       <td>${item.qty}</td>
-      <td>${money(item.rate)}</td>
       <td>${money(item.qty*item.rate)}</td>
-    </tr>`).join("");
+    </tr>
+  `).join("");
 
   const logo = logoData || $("topLogo").src;
   $("topLogo").src = logo;
   $("previewLogo").src = logo;
 }
 
-function escapeHTML(value) {
-  return String(value).replace(/[&<>"']/g, c => ({
-    "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
-  })[c]);
+function formatDate(value) {
+  if(!value) return "";
+  const parts = value.split("-");
+  if(parts.length !== 3) return value;
+  return parts[1]+"/"+parts[2]+"/"+parts[0];
 }
 
 function collectQuote() {
@@ -408,6 +505,7 @@ function collectQuote() {
   const subtotal = items.reduce((s,x)=>s+x.qty*x.rate,0);
   const discount = Math.max(0,Number($("discount").value)||0);
   const other = Math.max(0,Number($("other").value)||0);
+
   return {
     number:$("quoteNo").value,
     date:$("quoteDate").value,
@@ -424,19 +522,25 @@ function collectQuote() {
 
 function saveQuote() {
   const quote = collectQuote();
-  if (!quote.customer.trim()) {
+
+  if(!quote.customer.trim()) {
     alert("Please enter the customer name.");
     return;
   }
+
   let history = JSON.parse(localStorage.getItem("tv_quote_history")||"[]");
   const existing = history.findIndex(q=>q.number===quote.number);
+
   if(existing>=0) history[existing]=quote;
   else history.unshift(quote);
+
   localStorage.setItem("tv_quote_history",JSON.stringify(history));
+
   localStorage.setItem("tv_quote_sequence",String(Math.max(
     Number(localStorage.getItem("tv_quote_sequence")||0),
     Number(quote.number.split("-").pop())||0
   )));
+
   $("status").textContent = "Quotation saved on this device.";
   renderHistory();
 }
@@ -444,21 +548,27 @@ function saveQuote() {
 function renderHistory() {
   const history = JSON.parse(localStorage.getItem("tv_quote_history")||"[]");
   $("historyList").innerHTML = "";
+
   if(!history.length) {
     $("historyList").textContent = "No saved quotations yet.";
     return;
   }
-  history.forEach(q=>{
-    const div=document.createElement("div");
-    div.style.cssText="padding:10px 0;border-bottom:1px solid #e3edf5;";
-    const title=document.createElement("b");
-    title.textContent=q.number+" · "+q.customer;
-    const detail=document.createElement("div");
-    detail.textContent=money(q.total)+" · "+q.date;
-    const load=document.createElement("button");
-    load.className="light";
-    load.textContent="Open";
-    load.onclick=()=>loadQuote(q);
+
+  history.forEach(q => {
+    const div = document.createElement("div");
+    div.style.cssText = "padding:10px 0;border-bottom:1px solid #e3edf5";
+
+    const title = document.createElement("b");
+    title.textContent = q.number+" · "+q.customer;
+
+    const detail = document.createElement("div");
+    detail.textContent = money(q.total)+" · "+q.date;
+
+    const load = document.createElement("button");
+    load.className = "light";
+    load.textContent = "Open";
+    load.onclick = () => loadQuote(q);
+
     div.append(title,detail,load);
     $("historyList").appendChild(div);
   });
@@ -475,8 +585,10 @@ function loadQuote(q) {
   $("discount").value=q.discount;
   $("other").value=q.other;
   $("notes").value=q.notes;
+
   $("items").innerHTML="";
   q.items.forEach(x=>addItem(x.description,x.qty,x.rate));
+
   updateAll();
   $("status").textContent="Saved quotation opened.";
   window.scrollTo({top:0,behavior:"smooth"});
@@ -491,11 +603,14 @@ function newQuote() {
   $("other").value=0;
   $("notes").value="";
   $("items").innerHTML="";
+
   addItem();
   setNewNumber();
+
   $("quoteDate").value=new Date().toISOString().slice(0,10);
   $("validDate").value="";
   $("status").textContent="New quotation started.";
+
   updateAll();
   window.scrollTo({top:0,behavior:"smooth"});
 }
@@ -506,35 +621,49 @@ function printQuote() {
 }
 
 async function shareQuote() {
-  const q=collectQuote();
+  const q = collectQuote();
+
   const message =
 `TECHVIBE COOLING SOLUTIONS
 Quotation: ${q.number}
 Customer: ${q.customer}
 Date: ${q.date}
 Total: ${money(q.total)}
-Contact: 075 603 1417`;
+Contact: 075 603 1417 / 078 770 8831`;
+
   try {
-    if(navigator.share) await navigator.share({title:"TechVibe Quotation",text:message});
-    else if(navigator.clipboard) {
+    if(navigator.share) {
+      await navigator.share({
+        title:"TechVibe Quotation",
+        text:message
+      });
+    } else if(navigator.clipboard) {
       await navigator.clipboard.writeText(message);
       alert("Quotation summary copied.");
-    } else alert(message);
+    } else {
+      alert(message);
+    }
   } catch(e) {
-    if(e.name!=="AbortError") alert("Sharing is not available on this device.");
+    if(e.name!=="AbortError") {
+      alert("Sharing is not available on this device.");
+    }
   }
 }
 
-$("logoInput").addEventListener("change",e=>{
+$("logoInput").addEventListener("change",e => {
   const file=e.target.files[0];
   if(!file) return;
+
   if(!file.type.startsWith("image/")) {
     alert("Please select an image file.");
     return;
   }
+
   const reader=new FileReader();
-  reader.onload=()=>{
+
+  reader.onload=() => {
     logoData=reader.result;
+
     try {
       localStorage.setItem("tv_quote_logo",logoData);
       updateAll();
@@ -543,18 +672,21 @@ $("logoInput").addEventListener("change",e=>{
       alert("This image is too large. Please choose a smaller logo image.");
     }
   };
+
   reader.readAsDataURL(file);
 });
 
-document.querySelectorAll("main input, main textarea").forEach(el=>{
+document.querySelectorAll("main input,main textarea").forEach(el => {
   el.addEventListener("input",updateAll);
 });
 
 $("quoteDate").value=new Date().toISOString().slice(0,10);
+
 setNewNumber();
 addItem();
 renderHistory();
 updateAll();
 </script>
+
 </body>
 </html>
