@@ -1,9 +1,11 @@
-
 package com.techvibe.quotationmaker
 
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
+import android.print.PrintAttributes
+import android.print.PrintManager
+import android.webkit.JavascriptInterface
 import android.webkit.ValueCallback
 import android.webkit.WebChromeClient
 import android.webkit.WebView
@@ -23,12 +25,12 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
 
         webView = WebView(this)
-
         webView.settings.javaScriptEnabled = true
         webView.settings.domStorageEnabled = true
         webView.settings.allowFileAccess = true
         webView.settings.allowContentAccess = true
 
+        webView.addJavascriptInterface(PrintBridge(), "AndroidBridge")
         webView.webViewClient = WebViewClient()
 
         webView.webChromeClient = object : WebChromeClient() {
@@ -37,7 +39,6 @@ class MainActivity : ComponentActivity() {
                 callback: ValueCallback<Array<Uri>>?,
                 fileChooserParams: FileChooserParams?
             ): Boolean {
-
                 fileCallback?.onReceiveValue(null)
                 fileCallback = callback
 
@@ -61,8 +62,39 @@ class MainActivity : ComponentActivity() {
         }
 
         setContentView(webView)
-
         webView.loadUrl("file:///android_asset/index.html")
+    }
+
+    inner class PrintBridge {
+        @JavascriptInterface
+        fun printQuotation() {
+            runOnUiThread {
+                try {
+                    val manager =
+                        getSystemService(PRINT_SERVICE) as PrintManager
+
+                    val adapter =
+                        webView.createPrintDocumentAdapter("TechVibe_Quotation")
+
+                    val attributes = PrintAttributes.Builder()
+                        .setMediaSize(PrintAttributes.MediaSize.ISO_A4)
+                        .setMinMargins(PrintAttributes.Margins.NO_MARGINS)
+                        .build()
+
+                    manager.print(
+                        "TechVibe Quotation",
+                        adapter,
+                        attributes
+                    )
+                } catch (e: Exception) {
+                    android.widget.Toast.makeText(
+                        this@MainActivity,
+                        "PDF printing failed. Please try again.",
+                        android.widget.Toast.LENGTH_LONG
+                    ).show()
+                }
+            }
+        }
     }
 
     @Deprecated("Deprecated in Android")
@@ -74,11 +106,12 @@ class MainActivity : ComponentActivity() {
         super.onActivityResult(requestCode, resultCode, data)
 
         if (requestCode == FILE_REQUEST_CODE) {
-            val result = if (resultCode == RESULT_OK && data?.data != null) {
-                arrayOf(data.data!!)
-            } else {
-                null
-            }
+            val result =
+                if (resultCode == RESULT_OK && data?.data != null) {
+                    arrayOf(data.data!!)
+                } else {
+                    null
+                }
 
             fileCallback?.onReceiveValue(result)
             fileCallback = null
