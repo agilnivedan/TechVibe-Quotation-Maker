@@ -502,7 +502,12 @@ function newQuote() {
 
 function printQuote() {
   updateAll();
-  window.print();
+
+  if (window.AndroidBridge) {
+    AndroidBridge.printQuotation();
+  } else {
+    window.print();
+  }
 }
 
 async function shareQuote() {
